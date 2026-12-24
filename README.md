@@ -19,7 +19,7 @@ Building cloud infrastructure for the agentic era. Operational tools that measur
 ## 🔭 About Me
 
 - 🏢 **Deputy General Manager (Products & Solutions), Pico Public Cloud Limited** — Dhaka, Bangladesh (May 2025 – present). Owns the entire products and solutions portfolio: roadmap, portfolio management, and business results.
-- 🏛️ Previously **Deputy General Manager, FAO** (Nov 2019 – Apr 2025) — Azure AD mass deployment of 600+ Windows desktops across Bangladesh's Department of Livestock Services.
+- 🏛️ Previously **Various Roles, FAO** (May 2013 – Apr 2025) — Azure AD mass deployment of 600+ Windows desktops across Bangladesh's Department of Livestock Services.
 - 🔭 Currently contributing to **KEDA** (RocketMQ scaler) and **OpenCost** (ocost-splitter plugin)
 - 🌱 Deepening my knowledge in **cloud-native autoscaling**, **FinOps**, and **cost-aware scheduling**
 - 💡 Particularly interested in **cost-based autoscaling**, **DNS/GSLB failover measurement**, and **air-gapped AI deployment**
