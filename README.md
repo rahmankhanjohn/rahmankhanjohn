@@ -62,8 +62,6 @@ All tools: **MIT license, zero runtime dependencies.** The nine tools that check
 
 [![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rahmankhanjohn&layout=compact&theme=dark)](https://github.com/rahmankhanjohn/rahmankhanjohn)
 
-[![Profile Trophies](https://github-profile-trophy.vercel.app/?username=rahmankhanjohn&theme=darkhub&row=1&column=7)](https://github.com/rahmankhanjohn/rahmankhanjohn)
-
 ---
 
 ## ✍️ Writing
