@@ -29,8 +29,10 @@ cd rahmankhanjohn
 | [event-schema-lint](https://github.com/rahmankhanjohn/event-schema-lint) | Validates event schemas for versioning and idempotency | 9 | Python |
 | [boundary-check](https://github.com/rahmankhanjohn/boundary-check) | Analyzes service deps for co-deploy pairs and circular deps | 8 | Python |
 | [airgap-ai-stack](https://github.com/rahmankhanjohn/airgap-ai-stack) | Packs, verifies, deploys, and attests AI models in air-gapped enclaves | 17 | Go |
+| [keda-cost-scaler](https://github.com/rahmankhanjohn/keda-cost-scaler) | KEDA scaler that scales on OpenCost/Prometheus cost metrics | 7 | Go |
+| [failover-budget-go](https://github.com/rahmankhanjohn/failover-budget-go) | Go port of failover-budget resilience tool | — | Go |
 
-All tools: MIT license, zero runtime dependencies. The seven tools that check a repository, a proposal or a cost split print a paste-ready report line for your next review. portability-lint and openstack-lab print a report or JSON, and airgap-ai-stack writes an accreditation report.
+All tools: MIT license, zero runtime dependencies. The nine tools that check a repository, a proposal or a cost split print a paste-ready report line for your next review. portability-lint and openstack-lab print a report or JSON, and airgap-ai-stack writes an accreditation report.
 
 ## License
 
