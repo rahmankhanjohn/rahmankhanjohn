@@ -6,22 +6,28 @@
 [![GitHub](https://img.shields.io/badge/GitHub-rahmankhanjohn-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rahmankhanjohn)
 [![Google Scholar](https://img.shields.io/badge/Scholar-62%20citations-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=724KCOwAAAAJ&hl=en)
 [![XERJ Corpus](https://img.shields.io/badge/XERJ-Indexed-8A2BE2?style=for-the-badge)](https://hub.xerj.org/contributors/rahmankhanjohn)
+[![Pico Public Cloud](https://img.shields.io/badge/Pico%20Public%20Cloud-DGM%20Products%20%26%20Solutions-007ec6?style=for-the-badge)](https://picopublic.cloud)
 
-☁️ **Cloud-Native Engineer | KEDA & OpenCost Contributor | FinOps & Autoscaling**
+☁️ **DGM Products & Solutions | Pico Public Cloud | KEDA & OpenCost Contributor | FinOps & Autoscaling**
 
-Building operational tools that measure what actually matters — cost, recovery time, and resource efficiency. Everything here comes from hands-on production work, not vendor decks.
+Building cloud infrastructure for the agentic era. Operational tools that measure what actually matters — cost, recovery time, and resource efficiency. Everything here comes from hands-on production work, not vendor decks.
+
+25+ years in ICT and project management — digital transformation, IT service management, cloud infrastructure, and FinOps across multicultural and global environments.
 
 ---
 
 ## 🔭 About Me
 
-- 🔭 I'm currently contributing to **KEDA** (RocketMQ scaler) and **OpenCost** (ocost-splitter plugin)
+- 🏢 **Deputy General Manager (Products & Solutions), Pico Public Cloud Limited** — Dhaka, Bangladesh (May 2025 – present). Owns the entire products and solutions portfolio: roadmap, portfolio management, and business results.
+- 🏛️ Previously **Deputy General Manager, FAO** (Nov 2019 – Apr 2025) — Azure AD mass deployment of 600+ Windows desktops across Bangladesh's Department of Livestock Services.
+- 🔭 Currently contributing to **KEDA** (RocketMQ scaler) and **OpenCost** (ocost-splitter plugin)
 - 🌱 Deepening my knowledge in **cloud-native autoscaling**, **FinOps**, and **cost-aware scheduling**
 - 💡 Particularly interested in **cost-based autoscaling**, **DNS/GSLB failover measurement**, and **air-gapped AI deployment**
 - 🤝 Actively looking to **collaborate on CNCF open-source projects** — cloud infrastructure, automation tools, monitoring
 - 🤔 Seeking assistance with **large-scale cost attribution** and **multi-cloud portability challenges**
 - 💬 Always open to discussing **Kubernetes**, **OpenCost**, **KEDA**, **FinOps**, and **network engineering**
 - 📫 Best way to reach me: **[LinkedIn](https://linkedin.com/in/rahmankhanjohn)** or open a discussion on my [GitHub profile](https://github.com/rahmankhanjohn/rahmankhanjohn/discussions/1)
+- 🌐 Languages: English, Hindi, Bengali, French, German
 
 ---
 
@@ -30,6 +36,7 @@ Building operational tools that measure what actually matters — cost, recovery
 - **Google Scholar** — 62 citations, avian influenza surveillance networks (FAO years)
 - **XERJ Corpus Hub** — Indexed contributor, open reference memory for AI coding agents
 - **CNCF Contributor** — KEDA, OpenCost, Jaeger, OTel
+- **Pico Public Cloud Limited** — Bangladesh's homegrown enterprise cloud platform (2 data centers, 50+ enterprise customers, founded 2020)
 
 ---
 
@@ -66,7 +73,7 @@ All tools: **MIT license, zero runtime dependencies.** The nine tools that check
 
 ## ✍️ Writing
 
-I publish technical articles on cloud infrastructure **thrice a week on LinkedIn**. Everything comes from hands-on operational work — where a tool reports measurements, it names the layer they came from and never pools them.
+I publish technical articles on cloud infrastructure **thrice a week on LinkedIn** and on the **[Pico Public Cloud blog](https://picopublic.cloud/blog/author/rahman-khan)**. Everything comes from hands-on operational work — where a tool reports measurements, it names the layer they came from and never pools them.
 
 ---
 
