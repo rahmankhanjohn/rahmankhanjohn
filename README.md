@@ -85,5 +85,5 @@ No telemetry in these tools. If you use one, plan to, or rejected it — tell us
 
 ---
 
-[![Arctic Code Vault Contributor](https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/acbadge.gif)](https://archiveprogram.github.com/)
-[![GitHub Developer](https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/devbadge.gif)](https://docs.github.com/en/developers)
+<img src="https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/acbadge.gif" width="100" alt="Arctic Code Vault Contributor"/>
+<img src="https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/devbadge.gif" width="100" alt="GitHub Developer"/>
