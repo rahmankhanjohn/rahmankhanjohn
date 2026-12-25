@@ -40,7 +40,7 @@ Building cloud infrastructure for the agentic era. Operational tools that measur
 
 ---
 
-## dY>��,? Tools I Build
+## dY>����,? Tools I Build
 
 | Tool | What it does | Tests | Language |
 |------|-------------|-------|----------|
@@ -55,9 +55,9 @@ Building cloud infrastructure for the agentic era. Operational tools that measur
 | [boundary-check](https://github.com/rahmankhanjohn/boundary-check) | Analyzes service deps for co-deploy pairs and circular deps | 8 | Python |
 | [airgap-ai-stack](https://github.com/rahmankhanjohn/airgap-ai-stack) | Packs, verifies, deploys AI models in air-gapped enclaves | 17 | Go |
 | [keda-cost-scaler](https://github.com/rahmankhanjohn/keda-cost-scaler) | KEDA scaler that scales on OpenCost/Prometheus cost metrics | 7 | Go |
-| [failover-budget-go](https://github.com/rahmankhanjohn/failover-budget-go) | Go port of failover-budget resilience tool | – | Go |
+| [failover-budget-go](https://github.com/rahmankhanjohn/failover-budget-go) | Go port of failover-budget resilience tool | �?" | Go |
 | [cloud-cost-comparison](https://github.com/rahmankhanjohn/cloud-cost-comparison) | 36-month cloud cost comparison (AWS/GCP/Azure) | 8 | Go |
-| [vm2osp](https://github.com/rahmankhanjohn/vm2osp) | VM-to-OpenStack migration (VMware/KVM/Hyper-V) | – | Go |
+| [vm2osp](https://github.com/rahmankhanjohn/vm2osp) | VM-to-OpenStack migration (VMware/KVM/Hyper-V) | �?" | Go |
 
 All tools: **MIT license, zero runtime dependencies.** The fourteen tools that check a repository, a proposal, a cost split, or a failover budget print a paste-ready report line for your next review.
 
