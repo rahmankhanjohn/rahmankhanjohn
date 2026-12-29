@@ -65,11 +65,19 @@ All tools: **MIT license, zero runtime dependencies.** The fourteen tools that c
 
 ## GitHub Stats
 
-[![rahmankhanjohn's GitHub stats](https://github-readme-stats.vercel.app/api?username=rahmankhanjohn&show_icons=true&theme=dark)](https://github.com/rahmankhanjohn/rahmankhanjohn)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=rahmankhanjohn&show_icons=true&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api?username=rahmankhanjohn&show_icons=true&theme=default" />
+  <img alt="rahmankhanjohn's GitHub stats" src="https://github-readme-stats-fast.vercel.app/api?username=rahmankhanjohn&show_icons=true&theme=dark" />
+</picture>
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=rahmankhanjohn&theme=dark)](https://github.com/rahmankhanjohn/rahmankhanjohn)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=rahmankhanjohn&theme=dark&hide_border=true)](https://github.com/rahmankhanjohn/rahmankhanjohn)
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rahmankhanjohn&layout=compact&theme=dark)](https://github.com/rahmankhanjohn/rahmankhanjohn)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=rahmankhanjohn&layout=compact&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=rahmankhanjohn&layout=compact&theme=default" />
+  <img alt="Top Languages" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=rahmankhanjohn&layout=compact&theme=dark" />
+</picture>
 
 ---
 
