@@ -45,6 +45,9 @@ Building cloud infrastructure for the agentic era. Operational tools that measur
 | Tool | What it does | Tests | Language |
 |------|-------------|-------|----------|
 | [failover-budget](https://github.com/rahmankhanjohn/failover-budget) | Measures real DNS/GSLB failover time | 53 | Python |
+| [failover-probe](https://github.com/rahmankhanjohn/failover-probe) | **Measures** live DNS failover: per-resolver remaining TTL as Prometheus metrics | 2 | Go |
+| [cloud-lint](https://github.com/rahmankhanjohn/cloud-lint) | One CLI: GitOps structure, cloud portability, cost tags, event schemas, service boundaries | 5 | Python |
+| [keda-cost-kit](https://github.com/rahmankhanjohn/keda-cost-kit) | KEDA recipes + Grafana dashboard to autoscale on cost (USD/hour) with OpenCost | - | YAML |
 | [portability-lint](https://github.com/rahmankhanjohn/portability-lint) | Finds what breaks if you move clouds | 5 | Python |
 | [openstack-lab](https://github.com/rahmankhanjohn/openstack-lab) | Free OpenStack learning path, in scripts | 7 | Python |
 | [cost-tag-validator](https://github.com/rahmankhanjohn/cost-tag-validator) | Checks tagging taxonomy before finance asks | 20 | Python |
@@ -59,7 +62,7 @@ Building cloud infrastructure for the agentic era. Operational tools that measur
 | [cloud-cost-comparison](https://github.com/rahmankhanjohn/cloud-cost-comparison) | 36-month cloud cost comparison (AWS/GCP/Azure) | 8 | Go |
 | [vm2osp](https://github.com/rahmankhanjohn/vm2osp) | VM-to-OpenStack migration (VMware/KVM/Hyper-V) | - | Go |
 
-All tools: **MIT license, zero runtime dependencies.** The fourteen tools that check a repository, a proposal, a cost split, or a failover budget print a paste-ready report line for your next review.
+All tools: **MIT license, zero runtime dependencies.** The tools that check a repository, a proposal, a cost split, or a failover budget print a paste-ready report line for your next review.
 
 ---
 
