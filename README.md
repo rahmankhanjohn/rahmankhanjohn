@@ -56,6 +56,7 @@ Building cloud infrastructure for the agentic era. Operational tools that measur
 | [gitops-check](https://github.com/rahmankhanjohn/gitops-check) | Validates GitOps repo structure and secret externalization | 10 | Python |
 | [event-schema-lint](https://github.com/rahmankhanjohn/event-schema-lint) | Validates event schemas for versioning and idempotency | 9 | Python |
 | [boundary-check](https://github.com/rahmankhanjohn/boundary-check) | Analyzes service deps for co-deploy pairs and circular deps | 8 | Python |
+| [cncf-issue-finder](https://github.com/rahmankhanjohn/cncf-issue-finder) | Finds CNCF issues where outside PRs actually merge (ranked by repo merge velocity) | - | Python |
 | [airgap-ai-stack](https://github.com/rahmankhanjohn/airgap-ai-stack) | Packs, verifies, deploys AI models in air-gapped enclaves | 17 | Go |
 | [keda-cost-scaler](https://github.com/rahmankhanjohn/keda-cost-scaler) | KEDA scaler that scales on OpenCost/Prometheus cost metrics | 7 | Go |
 | [failover-budget-go](https://github.com/rahmankhanjohn/failover-budget-go) | Go port of failover-budget resilience tool | - | Go |
