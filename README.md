@@ -45,8 +45,8 @@ Building cloud infrastructure for the agentic era. Operational tools that measur
 | Tool | What it does | Tests | Language |
 |------|-------------|-------|----------|
 | [failover-budget](https://github.com/rahmankhanjohn/failover-budget) | Measures real DNS/GSLB failover time | 53 | Python |
-| [failover-probe](https://github.com/rahmankhanjohn/failover-probe) | **Measures** live DNS failover: per-resolver remaining TTL as Prometheus metrics | 4 | Go |
-| [cloud-lint](https://github.com/rahmankhanjohn/cloud-lint) | One CLI: GitOps structure, cloud portability, cost tags, event schemas, service boundaries | 5 | Python |
+| [failover-probe](https://github.com/rahmankhanjohn/failover-probe) | **Measures** live DNS failover: per-resolver remaining TTL as Prometheus metrics | 11 | Go |
+| [cloud-lint](https://github.com/rahmankhanjohn/cloud-lint) | One CLI: GitOps structure, cloud portability, cost tags, event schemas, service boundaries | 9 | Python |
 | [keda-cost-kit](https://github.com/rahmankhanjohn/keda-cost-kit) | KEDA recipes + Grafana dashboard to autoscale on cost (USD/hour) with OpenCost | - | YAML |
 | [portability-lint](https://github.com/rahmankhanjohn/portability-lint) | Finds what breaks if you move clouds | 5 | Python |
 | [openstack-lab](https://github.com/rahmankhanjohn/openstack-lab) | Free OpenStack learning path, in scripts | 7 | Python |
